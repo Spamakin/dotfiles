@@ -52,4 +52,4 @@ export NVM_DIR="$HOME/.nvm"
 eval "$(starship init zsh)"
 
 # tectonic / nextonic completions
-eval "$(nextonic show shell-completions zsh)"
+eval "$(nextonic --chatter minimal show shell-completions zsh)"
