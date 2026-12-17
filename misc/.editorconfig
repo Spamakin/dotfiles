@@ -12,8 +12,8 @@ insert_final_newline = true
 trim_trailing_whitespace = true
 charset = utf-8
 
-[*.py]
+[*.{py,sage}]
 indent_size = 4
 
-[*.sage]
+[*.{tex,bib,sty}]
 indent_size = 4
